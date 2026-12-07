@@ -10,6 +10,9 @@ def lab_1():
     #       пи возьмите равным 3.1415926
     #       точность указывается в функции round()
     # TODO здесь ваш код
+    
+
+        
     def circle_square(radius):
         pi = 3.1415926
         square =  round(pi*radius**2,4)
@@ -31,16 +34,33 @@ def lab_1():
         distance = (point_1[0]**2 + point_1[1]**2)**0.5
         print(f"POINT IN CIRCLE: {radius>=distance}")
     is_point_inside_circle(point_1,radius)
+    
+    def is_point_inside_square(point:tuple, radius:int):
+        print (f"Point in square: {abs(point[1]) <= radius and abs(point[0]) <= radius}")
 
 
 
 
     # Аналогично для другой точки
     point_2 = (30, 30)
+    point_3 = (60, 60)
+    point_4 = (20,20)
     # Если точка point_2 лежит внутри круга (radius = 42), то выведите на консоль True,
     # Или False, если точка лежит вовне круга.
     # TODO здесь ваш код
     is_point_inside_circle(point_2,radius)
+
+    print("ДОПОЛНИТЕЛЬНОЕ ЗАДАНИЕ")
+    print(f"Квадрат со стороной {radius * 2} в начале координат")
+    print(f"point_3 = {point_3}")
+    is_point_inside_circle(point_3,radius)
+    is_point_inside_square(point_3, radius)
+    print(f"point_4 = {point_4}")
+    is_point_inside_circle(point_4,radius)
+    is_point_inside_square(point_4, radius)
+
+
+
 
 
     # Пример вывода на консоль:

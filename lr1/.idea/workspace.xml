@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="31907a35-c3e8-455c-bde0-cc44f687bd7d" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../lr3/main/activity.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../lr3/main/exceptions.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../lr3/main/forms.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../lr3/main/templates/main/page.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../lr3/manage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../lr3/pytest.ini" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_00_distance.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_01_circle.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_02_operations.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_03_favorite_movies.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_04_my_family.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_05_zoo.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_06_songs_list.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_07_secret.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_08_garden.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_09_shopping.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/_10_store.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/__init__.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../main.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../tests.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/../отчет лр1.docx" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 8,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3N83wnBpmdfx9JVKopZ7EkAM8de" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="31907a35-c3e8-455c-bde0-cc44f687bd7d" name="Changes" comment="" />
+      <created>1796615107450</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796615107450</updated>
+    </task>
+    <servers />
+  </component>
+</project>

@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 
 # Есть словарь координат городов
-def lab_0():
+def lab_0(): 
     sites = {
         'Moscow': (550, 370),
         'London': (510, 510),
@@ -11,9 +11,9 @@ def lab_0():
 
     # Составим словарь словарей расстояний между ними
     # расстояние на координатной сетке - ((x1 - x2) ** 2 + (y1 - y2) ** 2) ** 0.5
-    calculate_distance(sites)
     # TODO здесь заполнение словаря
-def calculate_distance(sites:dict):
+    __calculate_distance(sites)
+def __calculate_distance(sites:dict):
     distances = {}
     for site_key,sites_values in sites.items():
         site_x = sites_values[0]

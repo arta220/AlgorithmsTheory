@@ -6,6 +6,6 @@ from ._06_songs_list import lab_6
 from ._05_zoo import lab_5
 from ._04_my_family import lab_4
 from ._03_favorite_movies import lab_3
-from ._02_operations import lab_02
+from ._02_operations import lab_2
 from ._01_circle import lab_1
 from ._00_distance import lab_0
