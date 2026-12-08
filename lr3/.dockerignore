@@ -6,3 +6,9 @@ __pycache__/
 .pytest_cache/
 *.sqlite3
 *.docxtou
+desktop/
+__pycache__/
+*.pyc
+.git/
+.venv/
+README.md

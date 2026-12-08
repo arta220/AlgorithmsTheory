@@ -1,18 +1,4 @@
 services:
-  web:
-    build: .
-    ports:
-      - "8000:8000"
-    environment:
-      DB_NAME: password_manager
-      DB_USER: postgres
-      DB_PASSWORD: postgres
-      DB_HOST: db
-      DB_PORT: 5432
-    depends_on:
-      db:
-        condition: service_healthy
-
   db:
     image: postgres:17
     environment:
@@ -26,6 +12,52 @@ services:
       interval: 5s
       timeout: 5s
       retries: 5
+    networks:
+      - app-network
+
+  web:
+    build: ./web
+    ports:
+      - "8000:8000"
+    environment:
+      DB_NAME: password_manager
+      DB_USER: postgres
+      DB_PASSWORD: postgres
+      DB_HOST: db
+      DB_PORT: 5432
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - app-network
+
+  desktop:
+    build: ./desktop
+    environment:
+      DB_NAME: password_manager
+      DB_USER: postgres
+      DB_PASSWORD: postgres
+      DB_HOST: db
+      DB_PORT: 5432
+      QT_QPA_PLATFORM: wayland
+      XDG_RUNTIME_DIR: /tmp/runtime
+      WAYLAND_DISPLAY: ${WAYLAND_DISPLAY}
+      DISPLAY: ${DISPLAY}
+      XDG_CACHE_HOME: /tmp/.cache
+    volumes:
+      # Проброс Wayland сокета
+      - ${XDG_RUNTIME_DIR}/${WAYLAND_DISPLAY}:/tmp/runtime/${WAYLAND_DISPLAY}
+      # Проброс X11 (линукс любблю)
+      - /tmp/.X11-unix:/tmp/.X11-unix:rw
+    networks:
+      - app-network
+    depends_on:
+      db:
+        condition: service_healthy
 
 volumes:
   postgres_data:
+
+networks:
+  app-network:
+    driver: bridge

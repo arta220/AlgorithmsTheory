@@ -1,7 +1,3 @@
-"""
-Тесты pytest для модуля logic.
-Запуск: pytest test_logic.py -v
-"""
 import pytest
 import logic
 
